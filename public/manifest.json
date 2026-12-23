@@ -1,0 +1,11 @@
+{
+  "name": "Ideneal",
+  "short_name": "Ideneal",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0b0d0b",
+  "background_color": "#0b0d0b",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
